@@ -1,0 +1,6 @@
+# Preserve the historical package and TXT bytes during checkout/staging.
+/release/alpha/** -text
+/reference/alpha/en-ru/** -text
+/reference/alpha/mes-txt/** -text
+# This legacy one-line placeholder was already stored as LF and checked out as CRLF.
+/release/alpha/lang/pic/etc/2 text eol=crlf

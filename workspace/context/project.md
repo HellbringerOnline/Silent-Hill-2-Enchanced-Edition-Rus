@@ -31,12 +31,11 @@
 
 ## Локальная инфраструктура
 
-Облачная копия находится в [приватном репозитории SH2](https://github.com/HellbringerOnline/Silent-Hill-2-Enchanced-Edition-Rus-Private). В ветке `master` используется общий Git-репозиторий для `workspace/`, `reference/` и `release/`. Ветка сохраняет общего предка с общедоступным SH2. Прежняя история самостоятельного редакторского репозитория сохранена в ветке `editorial-history`.
+Для локальной и облачной редактуры используется ветка [`work` приватного репозитория SH2](https://github.com/HellbringerOnline/Silent-Hill-2-Enchanced-Edition-Rus-Private/tree/work). В ней `workspace/`, `reference/` и `release/` входят в один Git-репозиторий. Локальная рабочая копия отслеживает `sh2-private/work`, облачная получает эту же ветку из `origin`. Прежняя история самостоятельного редакторского репозитория сохранена в ветке `editorial-history`. Порядок работы с публичной веткой описан в [плане переноса](workflow.md#план-переноса-в-основной-репозиторий).
 
 Архив редакторских материалов доступен во вложении [«Архив редакторских материалов»](https://github.com/HellbringerOnline/Silent-Hill-2-Enchanced-Edition-Rus-Private/releases/tag/editorial-archive-2026-08-21). Для сверки ремейка восстанови ZIP в `workspace/archive/`. Обычная правка и проверка корпуса работают без него. На Linux проверка из `workspace/` запускается командой `python3 tools/check_translation.py`.
 
-- внешний репозиторий: `D:\Рабочий стол\Silent-Hill-2-Enchanced-Edition-Rus`, ветка `master`;
-- локальный репозиторий: вложенная `workspace`, ветка `main`, без remote; внешний Git исключает её целиком;
+- прежняя локальная структура: внешний репозиторий `D:\Рабочий стол\Silent-Hill-2-Enchanced-Edition-Rus` с веткой `master` и отдельный репозиторий `workspace` с веткой `main`;
 - исходная локальная фиксация: `ad26db2`, до содержательной реконструкции;
 - установленная игра: `D:\Games\Silent Hill 2`;
 - исходные ролики: `data/movie`; оригинальный голосовой архив: `data/sound/adx/voice/voice.afs`;

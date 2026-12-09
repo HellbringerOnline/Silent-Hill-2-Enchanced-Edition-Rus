@@ -1,0 +1,7 @@
+/archive/*.zip
+__pycache__/
+*.py[cod]
+*.heaptimeline
+Trace-*.json.gz
+*.har
+*.log

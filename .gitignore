@@ -1,6 +1,3 @@
-# Local editorial repository; never publish it with the alpha package.
-/workspace/
-
 # Diagnostic artifacts
 *.heaptimeline
 Trace-*.json.gz

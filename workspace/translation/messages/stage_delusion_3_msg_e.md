@@ -254,6 +254,10 @@ Will you go down?<SELECT-YES-OR-NO>
 Спуститься?<SELECT-YES-OR-NO>
 ~~~
 
+**Комментарий**
+
+Вопрос «Спуститься?» закреплён для 降りますか？ и *Will you go down?*. В русском «спуститься» обозначает перемещение сверху вниз, в том числе в яму или колодец, и оставляет способ движения открытым. Ушаков определяет «спрыгнуть» как спуститься прыжком. Konami на с. 73 употребляет 降りる для выбора у двери в полу, а на с. 75 описывает сам прыжок и падение в столовую тюрьмы. [Большой универсальный словарь, «спуститься»](https://gramota.ru/poisk?dicts%5B0%5D=48&mode=slovari&query=%D0%BE%D0%BF%D1%83%D1%81%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F&simple=0) · [Ушаков, «спрыгнуть»](https://gufo.me/dict/ushakov/спрыгнуть) · [Konami, с. 73](https://www.silenthillmemories.net/publications/guides/silent_hill_2_official_guide.pdf#page=75) · [с. 75](https://www.silenthillmemories.net/publications/guides/silent_hill_2_official_guide.pdf#page=77)
+
 **Статус:** `унаследован`
 
 ## `stage_delusion_3_msg_e[0005]`

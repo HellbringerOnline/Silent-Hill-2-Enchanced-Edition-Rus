@@ -2214,4 +2214,8 @@ Will you go down?<SELECT-YES-OR-NO>
 Спуститься?<SELECT-YES-OR-NO>
 ~~~
 
+**Комментарий**
+
+Предварительно закреплён вопрос «Спуститься?». У могилы Джеймса японское 降りますか？ предлагает переместиться вниз. Русский глагол подходит и для движения внутрь ямы, а конкретное действие видно после выбора. Konami описывает переход под землю, подробное прохождение указывает на прыжок в могилу. [Значение «спуститься» и основание формулы](stage_delusion_3_msg_e.md#stage_delusion_3_msg_e0004) · [Konami, с. 82](https://www.silenthillmemories.net/publications/guides/silent_hill_2_official_guide.pdf#page=84) · [Прохождение лабиринта](https://www.silenthillmemories.net/sh2/walkthrough_10_the_labyrinth_en.htm)
+
 **Статус:** `унаследован`

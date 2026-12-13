@@ -321,6 +321,10 @@ Will you jump in?<SELECT-YES-OR-NO>
 Спрыгнуть?<SELECT-YES-OR-NO>
 ~~~
 
+**Комментарий**
+
+Предварительно закреплён вопрос «Спрыгнуть?» для люка с изготовленной ручкой. «Спуститься» уместно в описании маршрута, где важен переход на нижний уровень. В игровом вопросе 飛び降りますか？ прямо назван прыжок вниз, и «Спрыгнуть?» сохраняет эту точность. [Konami, с. 77](https://www.silenthillmemories.net/publications/guides/silent_hill_2_official_guide.pdf#page=79) · [Прохождение тюрьмы](https://www.silenthillmemories.net/sh2/walkthrough_09_toluca_prison_en.htm)
+
 **Статус:** `унаследован`
 
 ## `stage_prison_n_msg_e[0004]`

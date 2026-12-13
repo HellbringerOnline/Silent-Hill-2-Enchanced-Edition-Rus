@@ -51,7 +51,7 @@ Will you jump down?<SELECT-YES-OR-NO>
 
 **Комментарий**
 
-Джеймс смотрит в провал и после прыжка оказывается в колодце. «Спрыгнуть?» передаёт движение вниз, выраженное японским 飛び降りる. У Арсеньева описание темноты построено сходным образом — «Вокруг нашего костра было темно — ничего не видно». [BradyGames, с. 95](https://www.silenthillmemories.net/publications/guides/silent_hill_2_official_strategy_guide_brady.pdf#page=96) · [Кузнецов, «спрыгнуть»](https://gufo.me/dict/kuznetsov/спрыгнуть) · [Арсеньев, «Дерсу Узала»](https://www.100bestbooks.ru/files/Arseniev_Dersu_Uzala.pdf#page=5)
+Джеймс смотрит в провал и после прыжка оказывается в колодце. «Спуститься в колодец» описывает направление и цель движения. В игровом вопросе 飛び降りますか？ прямо назван прыжок вниз, поэтому закреплено «Спрыгнуть?». Konami также описывает прыжок глаголом 飛び込む. У Арсеньева описание темноты построено сходным образом — «Вокруг нашего костра было темно — ничего не видно». [Словарное значение «спуститься»](stage_delusion_3_msg_e.md#stage_delusion_3_msg_e0004) · [Konami, с. 73](https://www.silenthillmemories.net/publications/guides/silent_hill_2_official_guide.pdf#page=75) · [BradyGames, с. 95](https://www.silenthillmemories.net/publications/guides/silent_hill_2_official_strategy_guide_brady.pdf#page=96) · [Кузнецов, «спрыгнуть»](https://gufo.me/dict/kuznetsov/спрыгнуть) · [Арсеньев, «Дерсу Узала»](https://www.100bestbooks.ru/files/Arseniev_Dersu_Uzala.pdf#page=5)
 
 **Статус:** `контекст-проверен`
 

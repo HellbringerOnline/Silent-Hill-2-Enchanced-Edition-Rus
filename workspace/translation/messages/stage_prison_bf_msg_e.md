@@ -95,8 +95,12 @@ Will you go down?<SELECT-YES-OR-NO>
 
 Насколько она глубокая...?
 
-Спрыгнуть?<SELECT-YES-OR-NO>
+Спуститься?<SELECT-YES-OR-NO>
 ~~~
+
+**Комментарий**
+
+Предварительно согласован только вопрос «Спуститься?». Японское 降りますか？ обозначает движение вниз и допускает прыжок в провал за дверями морга. Konami описывает прыжки на этом отрезке вместе. [Значение «спуститься» и основание формулы](stage_delusion_3_msg_e.md#stage_delusion_3_msg_e0004) · [Konami, с. 77](https://www.silenthillmemories.net/publications/guides/silent_hill_2_official_guide.pdf#page=79) · [Прохождение тюрьмы](https://www.silenthillmemories.net/sh2/walkthrough_09_toluca_prison_en.htm)
 
 **Статус:** `унаследован`
 
@@ -144,8 +148,12 @@ Will you go down?<SELECT-YES-OR-NO>
 	другого выхода, кроме как
 	спрыгнуть...?
 
-Спрыгнуть?<SELECT-YES-OR-NO>
+Спуститься?<SELECT-YES-OR-NO>
 ~~~
+
+**Комментарий**
+
+Предварительно согласован только вопрос «Спуститься?». Перед вторым провалом, ведущим к лифту, Джеймс говорит о падении (落ちて行く), а в самом вопросе стоит общее 降りますか？. Русское «спуститься» сохраняет эту смену формулировки и подходит для перемещения вниз через провал. [Значение «спуститься» и основание формулы](stage_delusion_3_msg_e.md#stage_delusion_3_msg_e0004) · [Konami, с. 77](https://www.silenthillmemories.net/publications/guides/silent_hill_2_official_guide.pdf#page=79) · [Прохождение тюрьмы](https://www.silenthillmemories.net/sh2/walkthrough_09_toluca_prison_en.htm)
 
 **Статус:** `унаследован`
 
